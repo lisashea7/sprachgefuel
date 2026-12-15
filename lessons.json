@@ -1,1 +1,225 @@
-[["i1","idiom","A2","Das ist mir egal.","I don't mind.","Was möchtest du essen? Das ist mir egal.",["Das ist mir egal","Mir ist das egal"],"Informal; can also mean I don't care."],["i2","idiom","B1","Ich verstehe nur Bahnhof.","I don't understand a thing.","Bei dieser Erklärung verstehe ich nur Bahnhof.",["Ich verstehe nur Bahnhof"],"Literally: I only understand train station."],["i3","idiom","B1","Das ist nicht mein Bier.","That's not my problem.","Wie er das macht, ist nicht mein Bier.",["Das ist nicht mein Bier"],"Informal; literally: that's not my beer."],["i4","idiom","A2","Keine Ahnung.","No idea.","Wann kommt er? Keine Ahnung.",["Keine Ahnung","Ich habe keine Ahnung"],"Common informal response."],["p1","phrase","A2","Das kommt darauf an.","It depends.","Kommst du morgen? Das kommt darauf an.",["Das kommt darauf an","Es kommt darauf an"],"Darauf refers to what it depends on."],["p2","phrase","A2","Ich überlege es mir.","I'll think about it.","Danke für das Angebot. Ich überlege es mir.",["Ich überlege es mir","Ich werde es mir überlegen"],"Mir is the dative reflexive pronoun here."],["p3","phrase","B1","Soweit ich weiß, ist das richtig.","As far as I know, that's correct.","Soweit ich weiß, ist das richtig.",["Soweit ich weiß ist das richtig","Soweit ich weiß stimmt das"],"The finite verb follows the introductory subordinate clause."],["p4","phrase","A2","Könnten Sie das wiederholen?","Could you repeat that?","Entschuldigung, könnten Sie das wiederholen?",["Könnten Sie das wiederholen","Kannst du das wiederholen"],"Sie is formal; du is informal."],["p5","phrase","B1","Ich bin mir nicht sicher.","I'm not sure.","Ich bin mir nicht sicher, ob er kommt.",["Ich bin mir nicht sicher","Ich bin nicht sicher"],"A useful way to express uncertainty."],["a1","sound","A2","Ich möchte Milch.","I would like milk.","Ich möchte Milch.",["Ich möchte Milch"],"Practice the soft ch sound in ich and Milch."],["a2","sound","A2","Fünf grüne Bücher.","Five green books.","Fünf grüne Bücher.",["Fünf grüne Bücher"],"Round your lips for ü while keeping the tongue forward."],["a3","sound","B1","Auch nach acht Uhr.","Even after eight o'clock.","Auch nach acht Uhr.",["Auch nach acht Uhr"],"Practice the back ch sound in auch, nach and acht."]]
+[
+  [
+    "i1",
+    "idiom",
+    "A2",
+    "Das ist mir egal.",
+    "I don't mind.",
+    "Was möchtest du essen? Das ist mir egal.",
+    [
+      "Das ist mir egal",
+      "Mir ist das egal"
+    ],
+    "Informal; can also mean I don't care."
+  ],
+  [
+    "i2",
+    "idiom",
+    "B1",
+    "Ich verstehe nur Bahnhof.",
+    "I don't understand a thing.",
+    "Bei dieser Erklärung verstehe ich nur Bahnhof.",
+    [
+      "Ich verstehe nur Bahnhof"
+    ],
+    "Literally: I only understand train station."
+  ],
+  [
+    "i3",
+    "idiom",
+    "B1",
+    "Das ist nicht mein Bier.",
+    "That's not my problem.",
+    "Wie er das macht, ist nicht mein Bier.",
+    [
+      "Das ist nicht mein Bier"
+    ],
+    "Informal; literally: that's not my beer."
+  ],
+  [
+    "i4",
+    "idiom",
+    "A2",
+    "Keine Ahnung.",
+    "No idea.",
+    "Wann kommt er? Keine Ahnung.",
+    [
+      "Keine Ahnung",
+      "Ich habe keine Ahnung"
+    ],
+    "Common informal response."
+  ],
+  [
+    "p1",
+    "phrase",
+    "A2",
+    "Das kommt darauf an.",
+    "It depends.",
+    "Kommst du morgen? Das kommt darauf an.",
+    [
+      "Das kommt darauf an",
+      "Es kommt darauf an"
+    ],
+    "Darauf refers to what it depends on."
+  ],
+  [
+    "p2",
+    "phrase",
+    "A2",
+    "Ich überlege es mir.",
+    "I'll think about it.",
+    "Danke für das Angebot. Ich überlege es mir.",
+    [
+      "Ich überlege es mir",
+      "Ich werde es mir überlegen"
+    ],
+    "Mir is the dative reflexive pronoun here."
+  ],
+  [
+    "p3",
+    "phrase",
+    "B1",
+    "Soweit ich weiß, ist das richtig.",
+    "As far as I know, that's correct.",
+    "Soweit ich weiß, ist das richtig.",
+    [
+      "Soweit ich weiß ist das richtig",
+      "Soweit ich weiß stimmt das"
+    ],
+    "The finite verb follows the introductory subordinate clause."
+  ],
+  [
+    "p4",
+    "phrase",
+    "A2",
+    "Könnten Sie das wiederholen?",
+    "Could you repeat that?",
+    "Entschuldigung, könnten Sie das wiederholen?",
+    [
+      "Könnten Sie das wiederholen",
+      "Kannst du das wiederholen"
+    ],
+    "Sie is formal; du is informal."
+  ],
+  [
+    "p5",
+    "phrase",
+    "B1",
+    "Ich bin mir nicht sicher.",
+    "I'm not sure.",
+    "Ich bin mir nicht sicher, ob er kommt.",
+    [
+      "Ich bin mir nicht sicher",
+      "Ich bin nicht sicher"
+    ],
+    "A useful way to express uncertainty."
+  ],
+  [
+    "a1",
+    "sound",
+    "A2",
+    "Ich möchte Milch.",
+    "I would like milk.",
+    "Ich möchte Milch.",
+    [
+      "Ich möchte Milch"
+    ],
+    "Practice the soft ch sound in ich and Milch."
+  ],
+  [
+    "a2",
+    "sound",
+    "A2",
+    "Fünf grüne Bücher.",
+    "Five green books.",
+    "Fünf grüne Bücher.",
+    [
+      "Fünf grüne Bücher"
+    ],
+    "Round your lips for ü while keeping the tongue forward."
+  ],
+  [
+    "a3",
+    "sound",
+    "B1",
+    "Auch nach acht Uhr.",
+    "Even after eight o'clock.",
+    "Auch nach acht Uhr.",
+    [
+      "Auch nach acht Uhr"
+    ],
+    "Practice the back ch sound in auch, nach and acht."
+  ],
+  [
+    "i5",
+    "idiom",
+    "A1",
+    "Alles klar!",
+    "All right!",
+    "Alles klar, bis morgen!",
+    [
+      "Alles klar"
+    ],
+    "A common informal acknowledgment."
+  ],
+  [
+    "p6",
+    "phrase",
+    "A1",
+    "Wo ist der Bahnhof?",
+    "Where is the train station?",
+    "Entschuldigung, wo ist der Bahnhof?",
+    [
+      "Wo ist der Bahnhof"
+    ],
+    "The question word comes before the verb."
+  ],
+  [
+    "a4",
+    "sound",
+    "A1",
+    "Guten Morgen!",
+    "Good morning!",
+    "Guten Morgen!",
+    [
+      "Guten Morgen"
+    ],
+    "Practice the long first vowel in guten."
+  ],
+  [
+    "i6",
+    "idiom",
+    "B2",
+    "Das geht mir gegen den Strich.",
+    "That rubs me the wrong way.",
+    "Sein Verhalten geht mir gegen den Strich.",
+    [
+      "Das geht mir gegen den Strich"
+    ],
+    "The idiom expresses annoyance or disapproval."
+  ],
+  [
+    "p7",
+    "phrase",
+    "B2",
+    "Ich hätte damit rechnen müssen.",
+    "I should have expected that.",
+    "Im Nachhinein hätte ich damit rechnen müssen.",
+    [
+      "Ich hätte damit rechnen müssen"
+    ],
+    "The past subjunctive with a modal verb uses a double infinitive."
+  ],
+  [
+    "a5",
+    "sound",
+    "B2",
+    "Selbstverständlich berücksichtigen wir Ihre Wünsche.",
+    "Of course we take your wishes into account.",
+    "Selbstverständlich berücksichtigen wir Ihre Wünsche.",
+    [
+      "Selbstverständlich berücksichtigen wir Ihre Wünsche"
+    ],
+    "Practice the consonant clusters slowly before increasing speed."
+  ]
+]
